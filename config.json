@@ -10,6 +10,10 @@
         {
           "time": "19:00",
           "autoBook": true
+        },
+        {
+          "time": "21:00",
+          "autoBook": true
         }
       ]
     },
