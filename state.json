@@ -1,6 +1,6 @@
 {
   "known_open": {},
-  "last_check": "2026-12-05T15:12:00.055464+07:00",
+  "last_check": "2026-12-05T15:15:24.584696+07:00",
   "currently_open_count": 0,
   "autobook_attempts": {},
   "autobook_mode": "live",
@@ -11,6 +11,12 @@
       "reason": "existing_booking_unreadable",
       "unreadable": 1,
       "notified": "2026-12-04T16:25:25+07:00"
+    },
+    "2026-12-05|19:00": {
+      "since": "2026-12-05T15:13:20+07:00",
+      "reason": "existing_booking_unreadable",
+      "unreadable": 4,
+      "notified": "2026-12-05T15:13:21+07:00"
     }
   },
   "autobook": {
