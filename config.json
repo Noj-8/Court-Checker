@@ -4,22 +4,9 @@
       "name": "Sat",
       "date": "2026-12-12",
       "locations": [
-        "LOC001",
-        "LOC002"
+        "LOC001"
       ],
       "times": [
-        {
-          "time": "09:00",
-          "autoBook": true
-        },
-        {
-          "time": "10:00",
-          "autoBook": true
-        },
-        {
-          "time": "18:00",
-          "autoBook": true
-        },
         {
           "time": "19:00",
           "autoBook": true
