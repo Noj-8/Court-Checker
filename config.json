@@ -4,7 +4,8 @@
       "name": "Sun",
       "date": "2026-12-13",
       "locations": [
-        "LOC001"
+        "LOC001",
+        "LOC002"
       ],
       "times": [
         {
