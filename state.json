@@ -1,32 +1,12 @@
 {
   "known_open": {},
-  "last_check": "2026-12-12T23:58:22.276742+07:00",
+  "last_check": "2026-12-13T00:03:41.710302+07:00",
   "currently_open_count": 0,
   "autobook_attempts": {},
   "autobook_mode": "live",
   "autobook_dry_run": {},
   "autobook_retry": {},
   "autobook": {
-    "2026-12-12|20:00": {
-      "status": "paid",
-      "mode": "live",
-      "loc": "LOC001",
-      "loc_name": "Crystal Sports",
-      "date": "2026-12-12",
-      "time": "20:00",
-      "started_at": "2026-12-09T20:15:25+07:00",
-      "attempts": [
-        {
-          "n": 1,
-          "court_index": 6,
-          "at": "2026-12-09T20:15:27+07:00",
-          "http": 302,
-          "hint": "other",
-          "ref_fp": "1b8c7d4fd9bc"
-        }
-      ],
-      "result_at": "2026-12-09T20:15:28+07:00"
-    },
     "2026-12-13|19:00": {
       "status": "paid",
       "mode": "live",
@@ -66,48 +46,6 @@
         }
       ],
       "result_at": "2026-12-10T16:27:31+07:00",
-      "reason": "new_booking_unreadable"
-    },
-    "2026-12-12|10:00": {
-      "status": "unclear",
-      "mode": "live",
-      "loc": "LOC001",
-      "loc_name": "Crystal Sports",
-      "date": "2026-12-12",
-      "time": "10:00",
-      "started_at": "2026-12-10T16:46:27+07:00",
-      "attempts": [
-        {
-          "n": 1,
-          "court_index": 5,
-          "at": "2026-12-10T16:46:28+07:00",
-          "http": 302,
-          "hint": "parked",
-          "ref_fp": "bd781079c09c"
-        }
-      ],
-      "result_at": "2026-12-10T16:46:29+07:00",
-      "reason": "new_booking_unreadable"
-    },
-    "2026-12-12|21:00": {
-      "status": "unclear",
-      "mode": "live",
-      "loc": "LOC001",
-      "loc_name": "Crystal Sports",
-      "date": "2026-12-12",
-      "time": "21:00",
-      "started_at": "2026-12-10T19:12:25+07:00",
-      "attempts": [
-        {
-          "n": 1,
-          "court_index": 6,
-          "at": "2026-12-10T19:12:26+07:00",
-          "http": 302,
-          "hint": "parked",
-          "ref_fp": "f10d7c4541af"
-        }
-      ],
-      "result_at": "2026-12-10T19:12:27+07:00",
       "reason": "new_booking_unreadable"
     }
   }
