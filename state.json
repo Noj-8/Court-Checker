@@ -1,7 +1,9 @@
 {
-  "known_open": {},
-  "last_check": "2026-12-13T11:03:32.425723+07:00",
-  "currently_open_count": 0,
+  "known_open": {
+    "2026-12-13|LOC002|any|19:00": true
+  },
+  "last_check": "2026-12-13T11:08:26.488738+07:00",
+  "currently_open_count": 1,
   "autobook_attempts": {},
   "autobook_mode": "live",
   "autobook_dry_run": {},
