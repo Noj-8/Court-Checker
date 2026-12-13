@@ -1,13 +1,21 @@
 {
   "known_open": {
-    "2026-12-13|LOC002|any|20:00": true
+    "2026-12-13|LOC002|any|20:00": true,
+    "2026-12-16|LOC001|any|21:00": true
   },
-  "last_check": "2026-12-13T19:53:29.557339+07:00",
-  "currently_open_count": 0,
+  "last_check": "2026-12-13T19:58:30.745052+07:00",
+  "currently_open_count": 1,
   "autobook_attempts": {},
   "autobook_mode": "live",
   "autobook_dry_run": {},
-  "autobook_retry": {},
+  "autobook_retry": {
+    "2026-12-16|21:00": {
+      "since": "2026-12-13T19:56:24+07:00",
+      "reason": "existing_booking_unreadable",
+      "unreadable": 2,
+      "notified": "2026-12-13T19:56:27+07:00"
+    }
+  },
   "autobook": {
     "2026-12-13|19:00": {
       "status": "paid",
