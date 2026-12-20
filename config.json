@@ -17,6 +17,28 @@
           "autoBook": true
         }
       ]
+    },
+    {
+      "name": "Sat",
+      "date": "2026-12-26",
+      "locations": [
+        "LOC001",
+        "LOC002"
+      ],
+      "times": [
+        {
+          "time": "09:00",
+          "autoBook": true
+        },
+        {
+          "time": "10:00",
+          "autoBook": true
+        },
+        {
+          "time": "11:00",
+          "autoBook": true
+        }
+      ]
     }
   ]
 }
