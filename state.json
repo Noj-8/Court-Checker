@@ -1,7 +1,9 @@
 {
-  "known_open": {},
-  "last_check": "2026-12-20T18:58:39.827791+07:00",
-  "currently_open_count": 0,
+  "known_open": {
+    "2026-12-23|LOC001|any|20:00": true
+  },
+  "last_check": "2026-12-20T19:03:36.663626+07:00",
+  "currently_open_count": 1,
   "autobook_attempts": {},
   "autobook_mode": "live",
   "autobook_dry_run": {},
@@ -26,6 +28,27 @@
         }
       ],
       "result_at": "2026-12-18T23:30:38+07:00",
+      "reason": "new_booking_unreadable"
+    },
+    "2026-12-23|20:00": {
+      "status": "unclear",
+      "mode": "live",
+      "loc": "LOC001",
+      "loc_name": "Crystal Sports",
+      "date": "2026-12-23",
+      "time": "20:00",
+      "started_at": "2026-12-20T19:03:36+07:00",
+      "attempts": [
+        {
+          "n": 1,
+          "court_index": 5,
+          "at": "2026-12-20T19:03:38+07:00",
+          "http": 302,
+          "hint": "parked",
+          "ref_fp": "8116310e4f1e"
+        }
+      ],
+      "result_at": "2026-12-20T19:03:39+07:00",
       "reason": "new_booking_unreadable"
     }
   }
