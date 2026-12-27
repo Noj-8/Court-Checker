@@ -5,10 +5,11 @@
     "2026-12-31|LOC001|any|20:00": true,
     "2026-12-31|LOC002|any|18:00": true,
     "2026-12-31|LOC002|any|19:00": true,
-    "2026-12-31|LOC002|any|20:00": true
+    "2026-12-31|LOC002|any|20:00": true,
+    "2026-12-31|LOC002|any|11:00": true
   },
-  "last_check": "2026-12-27T19:33:35.462576+07:00",
-  "currently_open_count": 6,
+  "last_check": "2026-12-27T19:38:33.452518+07:00",
+  "currently_open_count": 7,
   "autobook_attempts": {},
   "autobook_mode": "live",
   "autobook_dry_run": {},
