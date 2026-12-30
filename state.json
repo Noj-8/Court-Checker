@@ -3,7 +3,7 @@
     "2027-01-02|LOC001|any|20:00": true,
     "2027-01-02|LOC001|any|10:00": true
   },
-  "last_check": "2026-12-30T12:03:43.151913+07:00",
+  "last_check": "2026-12-30T12:08:32.005330+07:00",
   "currently_open_count": 2,
   "autobook_attempts": {},
   "autobook_mode": "live",
