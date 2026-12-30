@@ -1,19 +1,6 @@
 {
   "targets": [
     {
-      "name": "Tue",
-      "date": "2026-12-29",
-      "locations": [
-        "LOC002"
-      ],
-      "times": [
-        {
-          "time": "22:00",
-          "autoBook": false
-        }
-      ]
-    },
-    {
       "name": "Sat",
       "date": "2027-01-02",
       "locations": [
